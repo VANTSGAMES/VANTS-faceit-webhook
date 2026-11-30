@@ -17,6 +17,10 @@
     {
       "binding": "VANTS_BUS_SERVICE",
       "service": "vants-bus"
+    },
+    {
+      "binding": "VANTS_INT_SERVICE",
+      "service": "vants-integraciones"
     }
   ]
 }
